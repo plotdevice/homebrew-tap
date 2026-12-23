@@ -1,6 +1,6 @@
 cask "plotdevice" do
-  version "2.0.0rc2"
-  sha256 "48f356b3f5d8a91f68d5e4f581762405a69ae5a9f3138854f7444f69398a1bd3"
+  version "2.0.0rc3"
+  sha256 "92ccbddf0e396aa15b3fb897a6d3bce23a94dfe41367440dfd3337f44731c02b"
 
   url "https://github.com/plotdevice/plotdevice/releases/download/v#{version}/PlotDevice_app-#{version}.zip",
       verified: "github.com/plotdevice/plotdevice/"
